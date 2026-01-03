@@ -1,0 +1,23 @@
+/* Orqa fon rangi */
+body {
+  background-color: #f5f5f5;
+}
+
+/* Matn rangi */
+p {
+  color: #333333;
+}
+
+/* Sarlavha */
+h1 {
+  color: #679edd;
+}
+
+/* Tugma */
+button {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
